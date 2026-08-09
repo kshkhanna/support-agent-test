@@ -1,0 +1,2 @@
+Q: Why is an account locked after payment?
+A: Payment gateways can take up to 2 hours to synchronize. Ask the user to log out and log back in. If the issue continues beyond 2 hours, escalate to engineering.

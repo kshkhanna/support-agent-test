@@ -1,0 +1,5 @@
+Subject: Account locked after payment
+From: angry_customer@example.com
+
+Hi, I paid my monthly subscription more than 3 hours ago, but my account is still locked.
+I already logged out and logged back in. Can you fix this immediately?

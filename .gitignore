@@ -1,0 +1,6 @@
+.env
+*.env
+node_modules/
+demo-output.txt
+.DS_Store
+.swytchcode/tooling.json.backup

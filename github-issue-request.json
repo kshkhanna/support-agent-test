@@ -1,0 +1,5 @@
+{
+  "title": "Support escalation: account remains locked after payment",
+  "body": "This is a fictional buildathon test ticket.\n\nCustomer reports that payment succeeded but the account remains locked.\n\nRecommended action: verify payment synchronization and account-unlock workflow.",
+  "labels": ["support-escalation"]
+}
